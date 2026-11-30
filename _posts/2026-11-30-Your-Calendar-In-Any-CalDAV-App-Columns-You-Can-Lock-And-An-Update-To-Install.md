@@ -20,7 +20,7 @@ Apple Calendar, Thunderbird, DAVx5 and other CalDAV apps can now show your OneCa
 
 When Google Calendar or Outlook replaces a change you made in OneCamp, your version is kept, and you can put it back.
 
-When an event moves, guests' answers to the old time no longer count. They're asked again, and the guest list shows who declined the old time, and when. Whoever moves the event, from OneCamp or from their calendar app, keeps their own answer.
+When an event moves, guests' answers to the old time no longer count, and they're asked again. Whoever moves the event, from OneCamp or from their calendar app, keeps their own answer.
 
 With AI, you can ask the assistant when your team is free, and it suggests times that fit everyone's working hours. And switching between calendar views now draws once, so it's quicker.
 
@@ -30,9 +30,9 @@ A booking page can now have a team. Ask its members to host together, and guests
 
 ## Time off that holds your notifications
 
-Time off now works like focus time. Your notifications wait until you're back, while urgent ones and your VIPs still get through, and teammates see "away until" and the day you're back on your profile and in a direct message.
+Time off now works like focus time. Your notifications wait until you're back, while urgent ones and your VIPs still get through.
 
-Send a direct message to someone who's on time off, and OneCamp tells you once, in that conversation, when they'll be back. Tasks that fall due while their owner is away are marked on lists, boards and the Timeline.
+Send a direct message to someone who's on time off, and OneCamp tells you once, in that conversation, when they'll be back.
 
 ## Columns and rows you can lock
 
