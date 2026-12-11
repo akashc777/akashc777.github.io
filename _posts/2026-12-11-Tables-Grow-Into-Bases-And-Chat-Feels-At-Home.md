@@ -1,6 +1,6 @@
 ---
 title: "Tables grow into bases, and chat feels at home"
-image: "/assets/images/post/onecamp-tables-grow-into-bases.jpg"
+image: "/assets/images/post/onecamp-tables-bases-cover.jpg"
 author: "Akash Hadagali"
 date: 2026-12-11 06:41:53 +0530
 description: "A new release you can install today, with AI or without. Tables gather into bases with an audience of their own, decide who edits which columns and rows, keep their versions, and mark what changed since you last looked. Chat gains the workspace's own emoji, link previews, sidebar sections you arrange, tabs beside every conversation, Later, and quiet channels that archive themselves. Calendar apps read and write OneCamp's calendar over CalDAV, booking pages share bookings among their hosts, and search saves your searches and finds tables and their rows."
@@ -25,6 +25,10 @@ The [last release story](https://onemana.dev/blog/triage-slas-and-a-calendar-for
 - **Rules and formulas.** Rules act on a table's rows, on the same engine as project rules, and keep a log of each run. Formulas gain 55 more spreadsheet functions, LOOKUP and whole-column reads among them, and formula columns get totals. With AI, describe a formula in words and AI writes it, or fixes one that doesn't read.
 - **Finding text in a big table** goes through an index of its own, so it stays quick.
 
+![The Launch budget table: each item links to rows in the Vendors table, Paid so far adds up what those vendors were paid, and Left is a formula, with totals underneath](/assets/images/post/onecamp-launch-budget-linked-rows.png)
+
+![A table's version history: named moments by Maya Chen, Tom Okafor and Sam Rivera, newest first](/assets/images/post/onecamp-table-versions.png)
+
 ## Chat feels at home
 
 - **The workspace's own emoji,** with aliases. Members add them, unless admins keep that to themselves.
@@ -36,7 +40,9 @@ The [last release story](https://onemana.dev/blog/triage-slas-and-a-calendar-for
 - **Quiet channels archive themselves** after a number of days the workspace chooses. A thread reply keeps a channel active, admins can preview what the next pass would archive, and any channel can be kept out.
 - **Slash commands.** `/join`, `/leave`, `/invite`, `/topic`, `/rename`, `/archive` and `/mute` each work as their buttons do.
 
-![The Launch budget table and the #engineering channel on a phone, in dark mode](/assets/images/post/onecamp-tables-and-chat-phone-dark.jpg)
+![The #launch channel: Unread and Launch sections in the sidebar, Launch budget, Run of show and Press page tabs beside the messages, a custom emoji and a link preview](/assets/images/post/onecamp-chat-sections-tabs.jpg)
+
+![The same #launch channel on a phone, in dark mode](/assets/images/post/onecamp-chat-phone-dark.png)
 
 ## Your calendar, in the app you already use
 
@@ -45,6 +51,8 @@ The [last release story](https://onemana.dev/blog/triage-slas-and-a-calendar-for
 - **Booking pages.** Round robin gives each booking to one free host in turn, and never books a host twice for the same time. Owners can write questions for guests, and the page lists the answers. A host's booked events are marked in their own calendar, and moving an event asks its guests again.
 - **Time off and away.** Admins can set someone's time off, in that person's own time zone, and a project's lineup and Timeline show who's away. A direct message to someone away gets one away reply per absence, tasks due while their owner is away say so, and pushes and email wait, as they do in focus time.
 - **With AI,** the assistant finds a time when a team is free.
+
+![A booking page for a 45-minute test ride with Lena Novak, Tom Okafor and Ravi Menon: Tuesday is picked and its free times show](/assets/images/post/onecamp-booking-page-test-rides.jpg)
 
 ## Search you can keep
 
