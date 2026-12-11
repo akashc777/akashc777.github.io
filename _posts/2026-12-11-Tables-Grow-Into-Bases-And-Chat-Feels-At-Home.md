@@ -10,7 +10,7 @@ tags: ["OneCamp", "Tables", "Chat", "Calendar", "Release", "Self-Hosted", "OpenS
 
 If you're new here: [OneCamp](https://onemana.dev) is a self-hosted workspace (chat, tasks, docs, calls, calendar and AI agents) that you install on your own server. It is [open source](https://github.com/OneMana-Soft/OneCamp) and free for up to 25 people.
 
-Everything in this post is in a new release you can install today, in both editions: v2.82.0 is the AI edition, and v1.67.0 is the edition without AI. The [release notes](https://onemana.dev/changelog/2026-12-11-tables-grow-into-bases-and-chat-feels-at-home) list it all, and the [installation guide's Updating section](https://onemana.dev/docs/installation#updating) has the steps. The few things that need AI say so.
+Everything in this post is in a new release you can install today, in both editions: the AI edition and the edition without AI. The [release notes](https://onemana.dev/changelog/2026-12-11-tables-grow-into-bases-and-chat-feels-at-home) list it all, and the [installation guide's Updating section](https://onemana.dev/docs/installation#updating) has the steps. The few things that need AI say so.
 
 Picture a team running a launch from three tables: the budget, the vendors and a content calendar. Until now each table stood on its own and was shared on its own. Now the three sit together in a base the whole launch team can open, with a snapshot taken before the big clean-up, a rule that only the finance lead changes the budget's figures, and a mark on every row that changed while you were away. The talk about it happens in a channel with the team's own emoji, a preview card under every link, and the budget pinned as a tab beside the conversation.
 
